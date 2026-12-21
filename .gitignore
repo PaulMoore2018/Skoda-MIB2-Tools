@@ -1,0 +1,12 @@
+# working folders
+build/
+card_out/
+__pycache__/
+*.pyc
+
+# logs and backups the installer writes onto the card
+startup-drive-mode/v1.5/drivemode/log.txt
+startup-drive-mode/v1.5/drivemode/unit_log.txt
+startup-drive-mode/v1.5/drivemode/backup/
+startup-drive-mode/v1.5/drivemode/ref_*.txt
+startup-drive-mode/v1.5/drivemode/drivemode.esd
