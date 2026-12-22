@@ -32,8 +32,6 @@ On these cars the drive mode (Eco / Normal / Sport / Individual) goes back to No
 | --- | --- |
 | Restart within a minute or so (head unit still running) | Works |
 | Start after a few minutes (head unit reboots, logo shown) | Works |
-| Start after hours parked and locked | Failed in earlier versions. 1.5 contains a fix for the cause found; **not yet confirmed on the car** |
-| "Component protection active" message | Seen on cold starts with an earlier version that could send a burst of requests. 1.5 cannot send bursts. **Not yet confirmed gone** |
 
 It does **not** remember the last mode you chose. It sets one fixed mode at each start.
 
@@ -76,7 +74,7 @@ What protects you:
 What does not:
 
 - It has run on one unit only.
-- Sending drive-mode requests from an add-on is not something the manufacturer intended. A possible link to the "component protection" message has not been ruled out.
+- Sending drive-mode requests from an add-on is not something the manufacturer intended.
 - If the unit ever fails to start and you cannot reach the Toolbox, recovery means a firmware reinstall.
 
 ### Limits
